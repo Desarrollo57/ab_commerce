@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ab_commerce
+
+  mongodb:
+    host: localhost
+    port: 27017
+    database: ejemplo01
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
